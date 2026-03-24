@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahorcado: Reino Canino</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="start-screen" class="screen active">
+        <h1>Ahorcado</h1>
+        <p>Desafío de palabras. Selecciona un tema:</p>
+        <div class="category-grid">
+            <button class="btn-main" onclick="initGame('TECNOLOGIA')">Tecnología</button>
+            <button class="btn-main" onclick="initGame('ANIMALES')">Animales</button>
+            <button class="btn-main" onclick="initGame('HOGAR')">Hogar</button>
+            <button class="btn-main" onclick="initGame('PROGRAMACION')">Código</button>
+        </div>
+    </div>
+
+    <div id="game-screen" class="screen">
+        <div class="game-header">
+            <h2 id="display-category">TEMA</h2>
+            <div id="score-display">Racha: <span id="current-score">0</span></div>
+        </div>
+        <canvas id="hangmanCanvas" width="200" height="230"></canvas>
+        <div id="hint-box">Pista: <span id="hint-text"></span></div>
+        <div id="word-display">_ _ _ _</div>
+        <div class="keyboard" id="keyboard"></div>
+    </div>
+
+    <div id="result-screen" class="screen">
+        <h1 class="result-title">GAME OVER 💀</h1>
+        <p id="result-message" class="result-info"></p>
+        <div id="final-score"></div>
+        <button class="btn-main" onclick="resetToHome()">Volver al Inicio</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
